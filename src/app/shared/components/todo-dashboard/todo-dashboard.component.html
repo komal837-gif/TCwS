@@ -1,0 +1,9 @@
+
+<div class="row">
+    <div class="col-md-6">
+        <app-todo-form (EmitNewTodo3)="onTodoAdd3($event)"  (emitNewTodo1)="ontodoAdd1($event)" (emitNewTodo)="OntodoAdd($event)"></app-todo-form>
+    </div>
+    <div class="col-md-6">
+        <app-todo-list [todoInfo3]="todoData" [todoInfo1]="todoData"  [todoInfo]="todoData"></app-todo-list>
+    </div>
+</div>

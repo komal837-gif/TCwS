@@ -1,0 +1,35 @@
+
+<form class="mb-5" #TodoForm="ngForm" (ngSubmit)="onSubmit()">
+
+    <div class="form-group">
+        <label for="todoItem">TodoItem<sub>*</sub></label>
+        <input required ngModel name="todoItem" type="text" class="form-control">
+    </div>
+
+    <button *ngIf="!isInEditMode" color="primary" class="btn btn-block" mat-raised-button>Add Todo</button>
+     <button type="button"  (click)="onUpdate()" *ngIf="isInEditMode" color="accent" class="btn btn-block" mat-raised-button>Update Todo</button>
+</form>
+
+<hr>
+
+<form class="mb-5" #TodoForm1="ngForm" (ngSubmit)="onTodoAdd()">
+    <div class="form-group">
+        <label for="todoItem">TodoItem<sub>*</sub></label>
+        <input ngModel name="todoItem" type="text" class="form-control">
+    </div>
+
+    <button *ngIf="!isInEditMode1" mat-raised-button color="primary" class="btn btn-block">Add Todo</button>
+    <button type="button"  (click)="onUpdate1()" *ngIf="isInEditMode1" mat-raised-button color="accent" class="btn btn-block">Update Todo</button>
+</form>
+
+<hr>
+
+<form #TodoForm3="ngForm" (ngSubmit)="onTodoAdd3()">
+    <div class="form-group">
+        <label for="todoItem">TodoItem<sub>*</sub></label>
+        <input ngModel name="todoItem" type="text" class="form-control" ngModel name="todoItem">
+    </div>
+
+    <button *ngIf="!isInEditMode3" class="btn btn-block" mat-raised-button color="primary">Add Todo</button>
+    <button (click)="onUpdated3()" *ngIf="isInEditMode3" type="button" class="btn btn-block" mat-raised-button color="accent">Update Todo</button> 
+</form>

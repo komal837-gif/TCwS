@@ -1,0 +1,39 @@
+
+<ul class="list-group mb-4" *ngIf="todoInfo.length > 0;else notodo">
+    <li class="list-group-item d-flex justify-content-between align-items-center" *ngFor="let todo of todoInfo; trackby:trackById" >
+        <strong>{{todo.todoItem}}</strong>
+       <div>
+             <button (click)="onEdit(todo)" mat-mini-fab color="primary" class="btn btn-sm"><mat-icon>edit</mat-icon></button>
+            <button (click)="onRemove(todo.todoId)" mat-mini-fab color="warn" class="btn btn-sm ml-2"><mat-icon>delete</mat-icon></button>
+       </div>
+    </li>
+</ul>
+
+<hr>
+
+<ul class="list-group" *ngIf="todoInfo1.length > 0;else notodo">
+    <li class="list-group-item d-flex justify-content-between align-items-center" *ngFor="let todo1 of todoInfo1;trackby:trackById1">
+        <strong>{{todo1.todoItem}}</strong>
+        <div>
+            <button (click)="onEdit1(todo1)" mat-mini-fab color="primary" class="btn btn-sm"><mat-icon>edit</mat-icon></button>
+            <button (click)="onRemove1(todo1)" mat-mini-fab color="warn" class="btn btn-sm ml-2"><mat-icon>delete</mat-icon></button>
+        </div>
+    </li>
+</ul>
+
+<ng-template #notodo>
+    <p class="alert alert-info">No Todos available..!!</p>
+</ng-template>
+
+<hr>
+
+<ul class="list-group" *ngIf="todoInfo3.length > 0;else notodo">
+    <li class="list-group-item d-flex justify-content-between align-items-center" *ngFor="let todo3 of todoInfo3;trackby:trackById3">
+        <strong>{{todo3.todoItem}}</strong>
+        <div>
+            <button (click)="onEdit3(todo3)" mat-mini-fab color="primary" class="btn btn-sm"><mat-icon>edit</mat-icon></button>
+             <button (click)="onRemove3(todo3)" mat-mini-fab color="warn" class="btn btn-sm ml-2"><mat-icon>delete</mat-icon></button>
+        </div>
+    </li>
+</ul>
+
